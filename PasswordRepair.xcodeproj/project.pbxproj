@@ -1,0 +1,242 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A26C00000000000000000001 /* PasswordRepairApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A26C00000000000000000011 /* PasswordRepairApp.swift */; };
+		A26C00000000000000000002 /* ApplePasswords.swift in Sources */ = {isa = PBXBuildFile; fileRef = A26C00000000000000000012 /* ApplePasswords.swift */; };
+		A26C00000000000000000003 /* JellyfinClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A26C00000000000000000013 /* JellyfinClient.swift */; };
+		A26C00000000000000000004 /* RotationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A26C00000000000000000014 /* RotationStore.swift */; };
+		A26C00000000000000000005 /* Terminal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A26C00000000000000000019 /* Terminal.swift */; };
+		A26C00000000000000000006 /* ApplePromptHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = A26C0000000000000000001A /* ApplePromptHost.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A26C00000000000000000011 /* PasswordRepairApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordRepairApp.swift; sourceTree = "<group>"; };
+		A26C00000000000000000012 /* ApplePasswords.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplePasswords.swift; sourceTree = "<group>"; };
+		A26C00000000000000000013 /* JellyfinClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JellyfinClient.swift; sourceTree = "<group>"; };
+		A26C00000000000000000014 /* RotationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RotationStore.swift; sourceTree = "<group>"; };
+		A26C00000000000000000015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A26C00000000000000000016 /* PasswordRepair.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PasswordRepair.entitlements; sourceTree = "<group>"; };
+		A26C00000000000000000017 /* LinkedSite.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LinkedSite.entitlements; sourceTree = "<group>"; };
+		A26C00000000000000000018 /* PasswordRepair.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PasswordRepair.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A26C00000000000000000019 /* Terminal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Terminal.swift; sourceTree = "<group>"; };
+		A26C0000000000000000001A /* ApplePromptHost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplePromptHost.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A26C00000000000000000021 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A26C00000000000000000030 = {
+			isa = PBXGroup;
+			children = (
+				A26C00000000000000000031 /* Sources */,
+				A26C00000000000000000032 /* Configuration */,
+				A26C00000000000000000033 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A26C00000000000000000031 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A26C00000000000000000011 /* PasswordRepairApp.swift */,
+				A26C00000000000000000012 /* ApplePasswords.swift */,
+				A26C00000000000000000013 /* JellyfinClient.swift */,
+				A26C00000000000000000014 /* RotationStore.swift */,
+				A26C00000000000000000019 /* Terminal.swift */,
+				A26C0000000000000000001A /* ApplePromptHost.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		A26C00000000000000000032 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				A26C00000000000000000015 /* Info.plist */,
+				A26C00000000000000000016 /* PasswordRepair.entitlements */,
+				A26C00000000000000000017 /* LinkedSite.entitlements */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		A26C00000000000000000033 /* Products */ = {
+			isa = PBXGroup;
+			children = (A26C00000000000000000018 /* PasswordRepair.app */,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A26C00000000000000000040 /* PasswordRepair */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A26C00000000000000000062 /* Target configuration list */;
+			buildPhases = (
+				A26C00000000000000000023 /* Sources */,
+				A26C00000000000000000021 /* Frameworks */,
+				A26C00000000000000000022 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = PasswordRepair;
+			productName = PasswordRepair;
+			productReference = A26C00000000000000000018 /* PasswordRepair.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A26C00000000000000000050 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2650;
+			};
+			buildConfigurationList = A26C00000000000000000061 /* Project configuration list */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base,);
+			mainGroup = A26C00000000000000000030;
+			productRefGroup = A26C00000000000000000033 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (A26C00000000000000000040 /* PasswordRepair */,);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A26C00000000000000000022 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A26C00000000000000000023 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A26C00000000000000000001 /* PasswordRepairApp.swift in Sources */,
+				A26C00000000000000000002 /* ApplePasswords.swift in Sources */,
+				A26C00000000000000000003 /* JellyfinClient.swift in Sources */,
+				A26C00000000000000000004 /* RotationStore.swift in Sources */,
+				A26C00000000000000000005 /* Terminal.swift in Sources */,
+				A26C00000000000000000006 /* ApplePromptHost.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A26C00000000000000000071 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A26C00000000000000000072 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A26C00000000000000000073 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"ARCHS[sdk=macosx*]" = arm64;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "$(PASSWORD_REPAIR_ENTITLEMENTS)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				EXECUTABLE_NAME = "password-repair";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Configuration/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 0.1.0;
+				PASSWORD_REPAIR_ENTITLEMENTS = Configuration/PasswordRepair.entitlements;
+				PILOT_HOST = "";
+				PRODUCT_BUNDLE_IDENTIFIER = dev.passwordrepair.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		A26C00000000000000000074 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"ARCHS[sdk=macosx*]" = arm64;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "$(PASSWORD_REPAIR_ENTITLEMENTS)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				EXECUTABLE_NAME = "password-repair";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Configuration/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 0.1.0;
+				PASSWORD_REPAIR_ENTITLEMENTS = Configuration/PasswordRepair.entitlements;
+				PILOT_HOST = "";
+				PRODUCT_BUNDLE_IDENTIFIER = dev.passwordrepair.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A26C00000000000000000061 /* Project configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A26C00000000000000000071 /* Debug */, A26C00000000000000000072 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A26C00000000000000000062 /* Target configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A26C00000000000000000073 /* Debug */, A26C00000000000000000074 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A26C00000000000000000050 /* Project object */;
+}
